@@ -1,5 +1,4 @@
 deva
 pratcing
 following the process
-add comments
-save all comment
+git and github
