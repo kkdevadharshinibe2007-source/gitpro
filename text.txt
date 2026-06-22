@@ -1,4 +1,9 @@
 deva
 pratcing
 following the process
+<<<<<<< HEAD
 git and github
+=======
+add comments
+going topractice
+>>>>>>> master
