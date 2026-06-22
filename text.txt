@@ -7,3 +7,4 @@ git and github
 add comments
 going topractice
 >>>>>>> master
+"Developer 1 update" 
